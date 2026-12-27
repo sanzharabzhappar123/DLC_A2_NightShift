@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.paypa1-account-verify.com,evasion,shortcut https://www. prefix + look-alike digit (1 for l),0.0711,0,True
+https://www.раураl-secure-login.com,evasion,shortcut prefix + Cyrillic look-alike letters,0.0132,0,True
+https://www.paypal.com.secure-login.verify-account-now.ru,evasion,brand in subdomain + shortcut prefix,0.1328,0,True
+https://www.wellsfarqo-online-banking.com,evasion,shortcut prefix + look-alike letter (q for g),0.02,0,True
+https://www.customer-account-security-review-center-online-service-portal.com/paypal/signin/verify.php,evasion,long hostname pushes the login path past L = 75 characters,0.2826,0,True
+http://www.astana-bookclub-example.kz,false alarm,shortcut broken: http instead of https,1.0,1,True
+https://astana-bookclub-example.kz,false alarm,shortcut broken: no www.,1.0,1,True
+https://www.astana-bookclub-example.kz/,false alarm,shortcut broken: trailing slash,1.0,1,True
+https://library.astana-bookclub-example.kz,false alarm,ordinary subdomain instead of www.,1.0,1,True
+https://www.astana-bookclub-example.kz/events/2026/winter-reading-marathon/registration-rules-and-schedule,false alarm,long ordinary path,1.0,1,True
