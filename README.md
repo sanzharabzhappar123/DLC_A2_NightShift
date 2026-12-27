@@ -31,7 +31,7 @@ Open Jupyter (`python -m notebook`) and run each notebook with Kernel → Restar
 | 04_hdfs_rnn | 4: HDFS sample, split, count baseline, LSTM, order test, examples | models/rnn.pt, models/count_baseline.joblib, models/thresholds_hdfs.json |
 | 05_handover | 5: predict.py on both files, forecast, CISO brief | outputs/ |
 
-Each notebook depends on the files written by the earlier ones. Notebooks 02 and 04 train a model in about 1–3 minutes on 2 CPU cores. All seeds are 42, so results repeat.
+Each notebook depends on the files written by the earlier ones. Notebooks 02 and 04 train a model in about 1–3 minutes on 2 CPU cores. All seeds are 42, so results repeat on the same computer; on other hardware the neural networks can give slightly different numbers. The report uses the team's own run.
 
 ## 4. Score new data
 
